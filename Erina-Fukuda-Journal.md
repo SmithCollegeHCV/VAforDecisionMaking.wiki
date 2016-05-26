@@ -17,3 +17,4 @@ May 26, 2016
 * Start Journal<br>
 * VizSec (cont.)<br>
    * Finished Filtering Articles<br>
+   * Create collaborative Google Excel Sheet<br>
