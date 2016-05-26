@@ -1,16 +1,16 @@
 May 24, 2016
 ---
-CITI Program Certification<br>
-Start VizSec Data Collection<br>
-Install Tableau<br>
-Start Time Log Sheet (Excel)<br>
+* CITI Program Certification<br>
+* Start VizSec Data Collection<br>
+* Install Tableau<br>
+* Start Time Log Sheet (Excel)<br>
 
 May 25, 2016
 ---
-VizSec (cont.)<br>
--->Start Filtering<br>
--->Complete 2 articles' data<br>
-GitHub Presentation
+* VizSec (cont.)<br>
+   * Start Filtering<br>
+   * Complete 2 articles' data<br>
+* GitHub Presentation
 
 May 26, 2016
 ---
