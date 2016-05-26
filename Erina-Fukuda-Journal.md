@@ -14,6 +14,6 @@ May 25, 2016
 
 May 26, 2016
 ---
-*Start Journal
-*VizSec (cont.)<br>
+* Start Journal<br>
+* VizSec (cont.)<br>
    * Finished Filtering Articles<br>
