@@ -5,14 +5,13 @@ Start VizSec Data Collection<br>
 Install Tableau<br>
 Start Time Log Sheet (Excel)<br>
 
-<br><br>
+<br>
 May 25, 2016
 ---
 VizSec (cont.)<br>
-&#09; Start Filtering<br>
-&#09 Complete 2 articles' data<br>
+Start Filtering<br>
+Complete 2 articles' data<br>
 GitHub Presentation
 
-<br><br>
 May 26, 2016
 ---
