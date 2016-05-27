@@ -26,7 +26,7 @@ _https://github.com/d3/d3/wiki/Tutorials_
 May 27, 2016
 ---
 * VizSec Meeting<br>
+* Start sorting VizSec articles for added years<br>
 * Start D3<br>
-* _**To Do Next Time:** Revise some VizSec data_<br>
-
+* _**To Do Next Time:** Revise some already inputted VizSec data (change graphs section,etc.)_<br>
 
