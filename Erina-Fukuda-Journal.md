@@ -22,3 +22,11 @@ May 26, 2016
 <br>
 * _**To Do Tomorrow:** Figure out how to download D3_<br>
 _https://github.com/d3/d3/wiki/Tutorials_
+
+May 27, 2016
+---
+* VizSec Meeting<br>
+* Revise past data<br>
+* 
+
+
