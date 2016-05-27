@@ -20,5 +20,5 @@ May 26, 2016
    * Create collaborative Google Excel Sheet<br>
    * Complete 2 articles' data
 <br>
-*** _To Do Tomorrow:** Figure out how to download D3_<br>
+* _**To Do Tomorrow:** Figure out how to download D3_<br>
 _https://github.com/d3/d3/wiki/Tutorials_
