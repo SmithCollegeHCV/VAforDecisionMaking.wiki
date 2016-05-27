@@ -19,3 +19,5 @@ May 26, 2016
    * Finished Filtering Articles<br>
    * Create collaborative Google Excel Sheet<br>
    * Complete 2 articles' data <br>
+_To Do Tomorrow: Figure out how to download D3_
+_https://github.com/d3/d3/wiki/Tutorials_
