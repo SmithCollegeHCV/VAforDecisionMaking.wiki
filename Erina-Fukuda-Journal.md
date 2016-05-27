@@ -20,13 +20,13 @@ May 26, 2016
    * Create collaborative Google Excel Sheet<br>
    * Complete 2 articles' data
 <br>
-* _**To Do Tomorrow:** Figure out how to download D3_<br>
+* _**To Do Next Time:** Figure out how to download D3_<br>
 _https://github.com/d3/d3/wiki/Tutorials_
 
 May 27, 2016
 ---
 * VizSec Meeting<br>
-* Revise past data<br>
-* 
+* Start D3<br>
+* _**To Do Next Time:** Revise some VizSec data_<br>
 
 
