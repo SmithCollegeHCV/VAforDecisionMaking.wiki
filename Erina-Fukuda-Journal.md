@@ -5,7 +5,7 @@ May 31, 2016
 * VizSec (cont.)
    * Complete 3 articles' data
    * Went back and revised 4 papers' data to accommodate changes discussed in previous meeting. (Generally D1, D2, D7A, D7B)
-   >_*NOTE*: I plan on coming back to these four papers once I finish all of the other ones because these were my first few so there is a higher chance of errors and I had some confusion/clarification that I needed in the beginning.
+   > _*NOTE*: I plan on coming back to these four papers once I finish all of the other ones because these were my first few so there is a higher chance of errors and I had some confusion/clarification that I needed in the beginning._
 * _**To Do Next Time:** Ask for some examples regarding the "D3" column_
 * _**To Do Next Time:** Doesn't have to be tomorrow, but when there's time, look over my comments in Google Sheet with Jordan_
 
