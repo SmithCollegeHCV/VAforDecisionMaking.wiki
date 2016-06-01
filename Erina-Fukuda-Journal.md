@@ -2,7 +2,7 @@ June 1, 2016
 ---
 * VizSec
    * Complete 4 articles' data
-   * Finished sorting new articles for 2009 and 2010 only
+   * Finished sorting new articles for 2006, 2009 and 2010
    * Continue sorting other years' articles
 
 May 31, 2016
