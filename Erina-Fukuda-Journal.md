@@ -1,3 +1,9 @@
+June 1, 2016
+---
+* VizSec
+   * Complete _ articles' data
+   * Sort added articles for 2009 and 2010 only
+
 May 31, 2016
 ---
 * General Meeting
