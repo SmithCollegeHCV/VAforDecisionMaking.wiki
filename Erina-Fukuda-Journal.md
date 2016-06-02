@@ -1,3 +1,8 @@
+June 2, 2016
+---
+* VizSec
+   * Complete _ articles' data
+
 June 1, 2016
 ---
 * VizSec
