@@ -4,7 +4,7 @@ June 1, 2016
    * Complete 4 articles' data
    * Finish sorting new articles for 2006, 2009 and 2010
    * Continue sorting other years' articles
-
+* _**To Do Next Time:** Talk about length/formatting/text wrapping in the Google Excel sheet!_
 May 31, 2016
 ---
 * General Meeting
