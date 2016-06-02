@@ -7,7 +7,7 @@ June 1, 2016
 ---
 * VizSec
    * Complete 4 articles' data
-   * Finish sorting new articles for 2006, 2009 and 2010
+   * Finish sorting new articles for 2006, 2009, 2010, 2015
    * Continue sorting other years' articles
 * _**To Do Next Time:** Talk about length/formatting/text wrapping in the Google Excel sheet!_
 
