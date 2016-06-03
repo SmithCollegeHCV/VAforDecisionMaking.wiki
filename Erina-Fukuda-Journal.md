@@ -1,7 +1,7 @@
 June 3, 2016
 ---
 * VizSec
-   * Complete 5.5 articles' data :smile: 
+   * Complete 5.5 articles' data!! :smile:
    * Meeting
       * Reading papers from specific years and do sample before leaving at end of the month
       * Include omitted articles into "EF Data" tab on Google Sheets so that data can be rearranged by year
