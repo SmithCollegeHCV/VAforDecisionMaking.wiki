@@ -1,8 +1,13 @@
 June 3, 2016
 ---
 * VizSec
-   * Complete _ articles' data
-   * _**To Do Next Time:** Add D3 column data for past data!_
+   * Complete 4.5 articles' data
+   * Meeting
+      * Reading papers from specific years and do sample before leaving at end of the month
+      * Include omitted articles into "EF Data" tab on Google Sheets so that data can be arranged by year
+   * _**To Do Next Time:** Add D3 column data for past data! (Those that need to be done labelled "TBA")_
+   * _**Jordan:** When you have time, can you look over the new articles in the "EF Omitted" tab? Also, I realized that while I was typing (when I use a quote, I usually read from my kindle and instead of copying and pasting from a laptop, I retype everything) I seem to have overwritten some cells because I wasn't looking as I was typing. I think I fixed everything, but I'll look over everything when we look over the data (just letting you know in case there were some errors). Thanks!_
+   * _**Monday:** Meeting with Jordan & Subashini about VizSec schedule!_
 
 June 2, 2016
 ---
