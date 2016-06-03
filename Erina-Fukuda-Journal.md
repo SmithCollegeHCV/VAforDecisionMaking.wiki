@@ -1,9 +1,14 @@
-June 2, 2016
+June 3, 2016
 ---
 * VizSec
    * Complete _ articles' data
-   * Finish sorting all articles from 2004-2015 and updated Google Sheet
-   * _**To Do Next Time:** Look over Google Sheet!_
+
+June 2, 2016
+---
+* VizSec
+   * Complete 2.5 articles' data
+   * Finish sorting all articles from 2004-2015 and update Google Sheet
+   * _**To Do Next Time:** Look over Google Sheet + questions/notes!_
 
 June 1, 2016
 ---
