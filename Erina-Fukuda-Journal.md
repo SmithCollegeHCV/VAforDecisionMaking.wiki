@@ -48,7 +48,7 @@ May 26, 2016
    * Create collaborative Google Excel Sheet
    * Complete 2 articles' data
 
-* ~~_**To Do Next Time:** Figure out how to download D3_~~
+* ~~_**To Do Next Time:** Figure out how to download D3_~~  
 ~~_https://github.com/d3/d3/wiki/Tutorials_~~
 
 May 25, 2016
