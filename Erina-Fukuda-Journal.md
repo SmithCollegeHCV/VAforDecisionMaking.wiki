@@ -4,9 +4,13 @@ June 3, 2016
    * Complete 4.5 articles' data
    * Meeting
       * Reading papers from specific years and do sample before leaving at end of the month
-      * Include omitted articles into "EF Data" tab on Google Sheets so that data can be arranged by year
+      * Include omitted articles into "EF Data" tab on Google Sheets so that data can be rearranged by year
+* Edit HCV Lab Google Calendar for half days
+
    * _**To Do Next Time:** Add D3 column data for past data! (Those that need to be done labelled "TBA")_
+
    * _**Jordan:** When you have time, can you look over the new articles in the "EF Omitted" tab? Also, I realized that while I was typing (when I use a quote, I usually read from my kindle and instead of copying and pasting from a laptop, I retype everything) I seem to have overwritten some cells because I wasn't looking as I was typing. I think I fixed everything, but I'll look over everything when we look over the data (just letting you know in case there were some errors). Thanks!_
+
    * _**Monday:** Meeting with Jordan & Subashini about VizSec schedule!_
 
 June 2, 2016
@@ -14,6 +18,7 @@ June 2, 2016
 * VizSec
    * Complete 2.5 articles' data
    * Finish sorting all articles from 2004-2015 and update Google Sheet
+
    * ~~_**To Do Next Time:** Look over Google Sheet + questions/notes!_~~
 
 June 1, 2016
@@ -22,6 +27,7 @@ June 1, 2016
    * Complete 4 articles' data
    * Finish sorting new articles for 2006, 2009, 2010, 2015
    * Continue sorting other years' articles
+
 * ~~_**To Do Next Time:** Talk about length/formatting/text wrapping in the Google Excel sheet!_~~
 
 May 31, 2016
@@ -32,6 +38,7 @@ May 31, 2016
    * Complete 3 articles' data
    * Went back and revised previous papers' data to accommodate changes discussed in previous meeting. (Generally D1, D2, D7A, D7B)  
    > _*NOTE*: I plan on coming back to these four papers once I finish all of the other ones because these were my first few so there is a higher chance of errors and I had some confusion/clarification that I needed in the beginning._
+
 * ~~_**To Do Next Time:** Ask for some examples regarding the "D3" column_~~
 * _**To Do Next Time:** Doesn't have to be tomorrow, but when there's time, look over my comments in Google Sheet with Jordan_
 
@@ -44,6 +51,7 @@ May 27, 2016
 * VizSec Meeting
 * Start sorting VizSec articles for added years
 * Start D3
+
 * ~~_**To Do Next Time:** Revise some already inputted VizSec data (change graphs section,etc.)_~~
 
 May 26, 2016
