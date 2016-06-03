@@ -2,13 +2,14 @@ June 3, 2016
 ---
 * VizSec
    * Complete _ articles' data
+   * _**To Do Next Time:** Add D3 column data for past data!_
 
 June 2, 2016
 ---
 * VizSec
    * Complete 2.5 articles' data
    * Finish sorting all articles from 2004-2015 and update Google Sheet
-   * _**To Do Next Time:** Look over Google Sheet + questions/notes!_
+   * ~~_**To Do Next Time:** Look over Google Sheet + questions/notes!_~~
 
 June 1, 2016
 ---
@@ -16,7 +17,7 @@ June 1, 2016
    * Complete 4 articles' data
    * Finish sorting new articles for 2006, 2009, 2010, 2015
    * Continue sorting other years' articles
-* _**To Do Next Time:** Talk about length/formatting/text wrapping in the Google Excel sheet!_
+* ~~_**To Do Next Time:** Talk about length/formatting/text wrapping in the Google Excel sheet!_~~
 
 May 31, 2016
 ---
@@ -26,7 +27,7 @@ May 31, 2016
    * Complete 3 articles' data
    * Went back and revised previous papers' data to accommodate changes discussed in previous meeting. (Generally D1, D2, D7A, D7B)  
    > _*NOTE*: I plan on coming back to these four papers once I finish all of the other ones because these were my first few so there is a higher chance of errors and I had some confusion/clarification that I needed in the beginning._
-* _**To Do Next Time:** Ask for some examples regarding the "D3" column_
+* ~~_**To Do Next Time:** Ask for some examples regarding the "D3" column_~~
 * _**To Do Next Time:** Doesn't have to be tomorrow, but when there's time, look over my comments in Google Sheet with Jordan_
 
 ---
