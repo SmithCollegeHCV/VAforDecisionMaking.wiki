@@ -38,7 +38,7 @@ May 27, 2016
 * VizSec Meeting
 * Start sorting VizSec articles for added years
 * Start D3
-* _**To Do Next Time:** Revise some already inputted VizSec data (change graphs section,etc.)_
+* ~~_**To Do Next Time:** Revise some already inputted VizSec data (change graphs section,etc.)_~~
 
 May 26, 2016
 ---
@@ -48,8 +48,8 @@ May 26, 2016
    * Create collaborative Google Excel Sheet
    * Complete 2 articles' data
 
-* _**To Do Next Time:** Figure out how to download D3_
-_https://github.com/d3/d3/wiki/Tutorials_
+* ~~_**To Do Next Time:** Figure out how to download D3_~~
+~~_https://github.com/d3/d3/wiki/Tutorials_~~
 
 May 25, 2016
 ---
