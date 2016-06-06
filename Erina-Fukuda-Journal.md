@@ -1,3 +1,22 @@
+June 6, 2016
+---
+* General Meeting
+* VizSec
+   * Meeting with Jordan & Subashini
+      * General Plan, Clarifications
+      * _**To Do Next Time:** Fill in D4 (Data Types) column for (every row above p9-fang other than p48, p64, p80, p88)_
+      * _**To Do Next Time:** Take note of articles that stand out_
+   * Meeting with Subashini
+      * Specific Plans
+         * Read articles from 2010-2015 (60 total) for small sample that we will be analyzing next Friday_
+         * Total Articles by Year: ~~**2009**:7,~~ **2010**:12, **2011**:6, **2012**:12, **2013**:9, **2014**: 10, **2015**:11
+         * Read something that Subashini has already read to compare data points to check for similarity/differences
+         * _**To Do Next Time:** Compare data for two articles tomorrow!_
+
+---
+Week 3 (5/31-6/03)
+---
+
 June 3, 2016
 ---
 * VizSec
