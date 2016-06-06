@@ -5,6 +5,9 @@ June 3, 2016
    * Meeting
       * Include omitted articles into "EF Data" tab on Google Sheets so that data can be rearranged by year
       * June 17, 2016 - Plan to read papers from specific years and do sampling
+
+> Hi Erina! Very nice work this week! Your productivity has really shot up. Let's plan two meetings this week: 1 on Monday to catch Subashini up on our discussion from last week, and one on Thursday/Friday (whenever we have a year or two of relatively complete data) to see if there are any patterns starting to emerge.
+
 * Edit HCV Lab Google Calendar for half days
 
    * _**To Do Next Time:** Add D3 column data for past data! (Those that need to be done labelled "TBA")_
