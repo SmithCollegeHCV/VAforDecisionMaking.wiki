@@ -4,7 +4,7 @@ June 7, 2016
 * VizSec
    * Complete _ articles' data
    * Add "Notes" and "Thoughts" column
-      * **Notes:** commenting on Google Sheets makes searching for comments hard so comments about confusion/trouble/etc. can be written here
+      * **Notes:** commenting on Google Sheets makes searching for comments hard (and rearranging can make comments disappear) so comments about confusion/trouble/etc. can be written here
       * **Thoughts:** one sentence to summarize thoughts on article. Hopefully will be helpful for picking out good articles and remembering them when we have our meeting to write the paper's draft later on.
    * Transfer all comments to "Notes" column so that Google Sheet can be reorganized without deleting comments
    * Reorganize Google Sheet by year and title
