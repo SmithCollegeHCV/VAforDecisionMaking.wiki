@@ -14,7 +14,7 @@ June 6, 2016
          * Read articles from 2010-2015 (60 total) for small sample that we will be analyzing next Friday
          * Total Articles by Year: ~~**2009**:7,~~ **2010**:12, **2011**:6, **2012**:12, **2013**:9, **2014**: 10, **2015**:11
          * Read article that Subashini has already read to compare data points to check for similarity/differences
-         * _**To Do Next Time:** Compare data for two articles tomorrow!_
+         * ~~_**To Do Next Time:** Read an article from 2015 by tomorrow so that we can compare data!_~~
 
 ---
 Week 3 (5/31-6/03)
