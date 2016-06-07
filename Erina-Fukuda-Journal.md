@@ -1,3 +1,10 @@
+June 7, 2016
+---
+* Theatre Field Trip - Possible Research
+* VizSec
+   * Complete _ articles' data
+   * Add "Notes" column with one sentence to summarize thoughts (helpful for picking out articles and remembering them?)
+
 June 6, 2016
 ---
 * General Meeting
