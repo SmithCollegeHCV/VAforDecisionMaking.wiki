@@ -1,6 +1,6 @@
 Current Progress:
---
-Number of Articles Done: 23
+---
+Number of Articles Done: 23  
 Years: ~~2010,~~ ~~2011,~~ 2012, 2013, 2014, 2015
 
 June 7, 2016
