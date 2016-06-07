@@ -2,7 +2,7 @@ June 6, 2016
 ---
 * General Meeting
 * VizSec
-   * Complete 3 articles' data
+   * Complete 4 articles' data
    * Meeting with Jordan & Subashini
       * General Plan, Clarifications
       * _**To Do Next Time:** Fill in D4 (Data Types) column for (every row above p9-fang other than p48, p64, p80, p88)_
