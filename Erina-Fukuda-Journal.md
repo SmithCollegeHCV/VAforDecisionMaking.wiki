@@ -3,7 +3,9 @@ June 7, 2016
 * Theatre Field Trip - Possible Research
 * VizSec
    * Complete _ articles' data
-   * Add "Notes" column with one sentence to summarize thoughts (helpful for picking out articles and remembering them?)
+   * Add "Notes" and "Thoughts" column
+      * **Notes:** commenting on Google Sheets makes searching for comments hard so comments about confusion/trouble/etc. can be written here
+      * **Thoughts:** one sentence to summarize thoughts on article. Hopefully will be helpful for picking out good articles and remembering them when we have our meeting to write the paper's draft later on.
 
 June 6, 2016
 ---
