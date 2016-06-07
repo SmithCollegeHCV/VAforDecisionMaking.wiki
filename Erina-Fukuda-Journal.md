@@ -26,15 +26,13 @@ June 3, 2016
       * Include omitted articles into "EF Data" tab on Google Sheets so that data can be rearranged by year
       * June 17, 2016 - Plan to read papers from specific years and do sampling
 
-> Hi Erina! Very nice work this week! Your productivity has really shot up. Let's plan two meetings this week: 1 on Monday to catch Subashini up on our discussion from last week, and one on Thursday/Friday (whenever we have a year or two of relatively complete data) to see if there are any patterns starting to emerge.
-
 * Edit HCV Lab Google Calendar for half days
 
    * _**To Do Next Time:** Add D3 column data for past data! (Those that need to be done labelled "TBA")_
 
    * _**Jordan:** When you have time, can you look over the new articles in the "EF Omitted" tab? Also, I realized that while I was typing (when I use a quote, I usually read from my kindle and instead of copying and pasting from a laptop, I retype everything) I seem to have overwritten some cells because I wasn't looking as I was typing. I think I fixed everything, but I'll look over everything when we look over the data (just letting you know in case there were some errors). Thanks!_
 
-   * _**Monday:** Meeting with Jordan & Subashini about VizSec schedule!_
+   * ~~_**Monday:** Meeting with Jordan & Subashini about VizSec schedule!_~~
 
 June 2, 2016
 ---
@@ -68,6 +66,7 @@ May 31, 2016
 ---
 Week 2 (5/31-6/03)
 ---
+> Hi Erina! Very nice work this week! Your productivity has really shot up. Let's plan two meetings this week: 1 on Monday to catch Subashini up on our discussion from last week, and one on Thursday/Friday (whenever we have a year or two of relatively complete data) to see if there are any patterns starting to emerge.
 
 May 27, 2016
 ---
