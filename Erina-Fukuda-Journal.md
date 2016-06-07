@@ -1,7 +1,8 @@
-Current Progress:
+**Current Progress:**
 ---
-Number of Articles Done: 23  
-Years: ~~2010,~~ ~~2011,~~ 2012, 2013, 2014, 2015
+**Number of Articles Done:** 23  
+**Years (Sample):** ~~2010,~~ ~~2011,~~ 2012, 2013, 2014, 2015
+**Years (non-Sample):** 2004, 2005, 2006, 2007, 2008, 2009
 
 June 7, 2016
 ---
