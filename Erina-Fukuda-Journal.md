@@ -1,14 +1,14 @@
 **Current Progress:**
 ---
-**Number of Articles Done:** 23  
-**Years (Sample):** ~~2010,~~ ~~2011,~~ 2012 (6), 2013 (9), 2014 (10), 2015 (10)  = _Total: 60_  
+**Number of Articles Done:** 25.5  
+**Years (Sample):** ~~2010,~~ ~~2011,~~ 2012 (5.5), 2013 (9), 2014 (10), 2015 (10)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
 June 7, 2016
 ---
 * Theatre Field Trip - Possible Research
 * VizSec
-   * Complete _ articles' data
+   * Complete 2.5 articles' data
    * Add "Notes" and "Thoughts" column
       * **Notes:** commenting on Google Sheets makes searching for comments hard (and rearranging can make comments disappear) so comments about confusion/trouble/etc. can be written here
       * **Thoughts:** one sentence to summarize thoughts on article. Hopefully will be helpful for picking out good articles and remembering them when we have our meeting to write the paper's draft later on.
