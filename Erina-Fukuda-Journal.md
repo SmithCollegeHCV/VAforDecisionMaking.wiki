@@ -14,7 +14,8 @@ June 7, 2016
       * **Thoughts:** one sentence to summarize thoughts on article. Hopefully will be helpful for picking out good articles and remembering them when we have our meeting to write the paper's draft later on.
    * Transfer all comments to "Notes" column so that Google Sheet can be reorganized without deleting comments
    * Reorganize Google Sheet by year and title
-   * _**To Do Next Time:** Go over _rearranged_ Google sheet/template with Subashini, compare data for three samples (one each + specifically requested that Subashini read one because it was a confusing article)
+   * Keep track of number of articles in each year + Create "Current Progress" section for future planning
+   * _**To Do Next Time:** Go over rearranged Google sheet/template with Subashini, compare data for three samples (one each + specifically requested that Subashini read one because it was a confusing article)_
 
 June 6, 2016
 ---
