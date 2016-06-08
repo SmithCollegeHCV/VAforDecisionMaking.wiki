@@ -13,6 +13,7 @@ June 8, 2016
       * Compare Data for 2 articles
       * Look over confusing article
       * Plan
+         * Erina - by June 20, would have read
    * Meeting with Jordan
       * Go over questions
       * Update Jordan on things talked about during meeting
