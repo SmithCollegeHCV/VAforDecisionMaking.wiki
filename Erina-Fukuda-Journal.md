@@ -8,6 +8,14 @@ June 8, 2016
 * STEM Lunch Talk
 * VizSec
    * Complete _ articles' data
+   * Meeting with Subashini
+      * Compare Data for 2 articles
+      * Look over confusing articles
+      * Plan
+   * Meeting with Jordan
+      * Go over questions
+      * Update Jordan on things talked about during meeting
+      * Set up date to draft paper
 
 June 7, 2016
 ---
