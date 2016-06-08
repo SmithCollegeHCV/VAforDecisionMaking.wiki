@@ -1,19 +1,18 @@
 **Current Progress:**
 ---
-**Number of Articles Done:** 27  
-**Years (Sample):** ~~2010,~~ ~~2011,~~ 2012 (4), 2013 (9), 2014 (10), 2015 (10)  = _Total: 60_  
+**Number of Articles Done:** 30  
+**Years (Sample):** ~~2010,~~ ~~2011,~~ 2012 (1), 2013 (9), 2014 (10), 2015 (10)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
 June 8, 2016
 ---
 * STEM Lunch Talk
 * VizSec
-   * Complete _ articles' data
+   * Complete 3 articles' data
    * Meeting with Subashini
       * Compare Data for 2 articles
       * Look over confusing article
       * Plan
-         * Erina - by June 20, would have read
    * Meeting with Jordan
       * Go over questions
       * Update Jordan on things talked about during meeting
