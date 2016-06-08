@@ -11,7 +11,7 @@ June 8, 2016
    * Complete _ articles' data
    * Meeting with Subashini
       * Compare Data for 2 articles
-      * Look over confusing articles
+      * Look over confusing article
       * Plan
    * Meeting with Jordan
       * Go over questions
