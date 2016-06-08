@@ -4,6 +4,11 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ 2012 (4), 2013 (9), 2014 (10), 2015 (10)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 8, 2016
+* STEM Lunch Talk
+* VizSec
+   * Complete _ articles' data
+
 June 7, 2016
 ---
 * Theatre Field Trip - Possible Research
@@ -24,7 +29,7 @@ June 6, 2016
 * VizSec
    * Complete 4 articles' data
    * Reorganize Google Sheet with added articles (originally in "omitted") arranged in order
-      * _**To Do When There's Time:** Rearrange the whole dataset by date/title_
+      * ~~_**To Do When There's Time:** Rearrange the whole dataset by date/title_~~
    * Meeting with Jordan & Subashini
       * General Plan, Clarifications
       * _**To Do Next Time:** Fill in D4 (Data Types) column for (every row above p9-fang other than p48, p64, p80, p88)_
@@ -66,6 +71,7 @@ June 2, 2016
 
 June 1, 2016
 ---
+* STEM Lunch Talk
 * VizSec
    * Complete 4 articles' data
    * Finish sorting new articles for 2006, 2009, 2010, 2015
