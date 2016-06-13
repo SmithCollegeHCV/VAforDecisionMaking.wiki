@@ -9,7 +9,7 @@ June 12, 2016
 _(Make-up for June 10 Absence)_
 * Complete 1.5 articles' data
 
-June 10, 2016
+June 10, 2016 (Half Day)
 ---
 * Complete 2 articles' data
 * _**To Do Next Time:** Theatre Research - Make Paper Wigs and 3D Scan on Monday @ 1 pm!!_
@@ -80,7 +80,7 @@ June 3, 2016
 
    * ~~_**Monday:** Meeting with Jordan & Subashini about VizSec schedule!_~~
 
-June 2, 2016
+June 2, 2016 (Half Day)
 ---
 * VizSec
    * Complete 2.5 articles' data
@@ -115,7 +115,7 @@ Week 2 (5/31-6/03)
 ---
 > Hi Erina! Very nice work this week! Your productivity has really shot up. Let's plan two meetings this week: 1 on Monday to catch Subashini up on our discussion from last week, and one on Thursday/Friday (whenever we have a year or two of relatively complete data) to see if there are any patterns starting to emerge.
 
-May 27, 2016
+May 27, 2016 (Half Day)
 ---
 * VizSec Meeting
 * Start sorting VizSec articles for added years
