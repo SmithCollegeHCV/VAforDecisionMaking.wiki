@@ -6,6 +6,7 @@
 
 June 13, 2016
 ---
+* SURF Botanical Garden Workshop
 * VizSec
    * Complete _ articles' data 1
    * Start working on going back and adding missing D3 & D4 columns
