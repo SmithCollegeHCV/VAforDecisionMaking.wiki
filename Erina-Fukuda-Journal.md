@@ -1,14 +1,14 @@
 **Current Progress:**
 ---
-**Number of Articles Done:** 33.5   
+**Number of Articles Done:** 34   
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (8)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
 June 13, 2016
 ---
-* _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
 * VizSec
    * Complete _ articles' data
+* _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
 
 June 12, 2016
 ---
