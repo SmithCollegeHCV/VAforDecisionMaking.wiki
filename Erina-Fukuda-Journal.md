@@ -1,8 +1,18 @@
 **Current Progress:**
 ---
 **Number of Articles Done:** 30  
-**Years (Sample):** ~~2010,~~ ~~2011,~~ 2012 (1), 2013 (9), 2014 (10), 2015 (10)  = _Total: 60_  
+**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9.5), 2015 (8)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
+
+June 12, 2016
+---
+_(Make-up for June 10 Absence)_
+* Complete 1.5 articles' data
+
+June 11, 2016
+---
+* Complete 2 articles' data
+* _**To Do Next Time:** Theatre Research - Make Paper Wigs and 3D Scan on Monday @ 1 pm!!_
 
 June 8, 2016
 ---
