@@ -10,6 +10,8 @@ June 13, 2016
 * VizSec
    * Complete _ articles' data 1
    * Start working on going back and adding missing D3 & D4 columns
+* Theatre Costumes Project
+   * 3D Scanning Hats
 * _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
 
 June 12, 2016
