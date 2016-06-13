@@ -39,8 +39,8 @@ June 7, 2016
    * Transfer all comments to "Notes" column so that Google Sheet can be reorganized without deleting comments
    * Reorganize Google Sheet by year and title
    * Keep track of number of articles in each year + Create "Current Progress" section for future planning
-   * _**To Do Next Time:** Go over rearranged Google sheet/template with Subashini, compare data for samples_
-   * _**To Do Next Time:** Go over confusing article with Subashini discussed today
+   * ~~_**To Do Next Time:** Go over rearranged Google sheet/template with Subashini, compare data for samples_~~
+   * ~~_**To Do Next Time:** Go over confusing article with Subashini discussed today_~~
 
 June 6, 2016
 ---
@@ -52,7 +52,7 @@ June 6, 2016
    * Meeting with Jordan & Subashini
       * General Plan, Clarifications
       * _**To Do Next Time:** Fill in D4 (Data Types) column for (every row above p9-fang other than p48, p64, p80, p88)_
-      * _**To Do Next Time:** Take note of articles that stand out_
+      * ~~_**To Do Next Time:** Take note of articles that stand out_~~
    * Meeting with Subashini
       * Specific Plans
          * Read articles from 2010-2015 (60 total) for small sample that we will be analyzing next Friday
