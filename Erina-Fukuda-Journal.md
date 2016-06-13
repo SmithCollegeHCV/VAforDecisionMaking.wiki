@@ -1,18 +1,26 @@
 **Current Progress:**
 ---
 **Number of Articles Done:** 33.5   
-**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9.5), 2015 (8)  = _Total: 60_  
+**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (8)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
+
+June 13, 2016
+---
+* _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
+* VizSec
+   * Complete _ articles' data
 
 June 12, 2016
 ---
 _(Make-up for June 10 Absence)_
-* Complete 1.5 articles' data
+* VizSec
+   * Complete 2 articles' data
 
 June 10, 2016 (Half Day)
 ---
-* Complete 2 articles' data
-* _**To Do Next Time:** Theatre Research - Make Paper Wigs and 3D Scan on Monday @ 1 pm!!_
+* VizSec
+   * Complete 2 articles' data
+* _**To Do Monday:** Theatre Research - Make Paper Wigs and 3D Scan on Monday @ 1:30 pm!!_
 
 June 8, 2016
 ---
