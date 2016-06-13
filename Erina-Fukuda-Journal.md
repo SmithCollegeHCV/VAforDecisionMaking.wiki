@@ -1,14 +1,14 @@
 **Current Progress:**
 ---
-**Number of Articles Done:** 35   
-**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (7)  = _Total: 60_  
+**Number of Articles Done:** 36   
+**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (6)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
 June 13, 2016
 ---
 * SURF Botanical Garden Workshop
 * VizSec
-   * Complete 1.5 articles' data
+   * Complete 2.5 articles' data
    * Go back and try to add all missing D3 & D4 columns for specific data entries
 * Theatre Costumes Project
    * 3D Scanning Hats
