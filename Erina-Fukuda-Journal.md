@@ -13,6 +13,7 @@ June 13, 2016
 * Theatre Costumes Project
    * 3D Scanning Hats
 * _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
+* _**To Do Next Wednesday:** Meeting to make paper wigs!_
 
 June 12, 2016
 ---
