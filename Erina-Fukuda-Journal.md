@@ -8,8 +8,8 @@ June 13, 2016
 ---
 * SURF Botanical Garden Workshop
 * VizSec
-   * Complete _ articles' data 1
-   * Start working on going back and adding missing D3 & D4 columns
+   * Complete 1.5 articles' data
+   * Go back and try to add all missing D3 & D4 columns for specific data entries
 * Theatre Costumes Project
    * 3D Scanning Hats
 * _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
@@ -18,13 +18,13 @@ June 12, 2016
 ---
 _(Make-up for June 10 Absence)_
 * VizSec
-   * Complete 2 articles' data
+   * Complete 1.5 articles' data
 
 June 10, 2016 (Half Day)
 ---
 * VizSec
    * Complete 2 articles' data
-* _**To Do Monday:** Theatre Research - Make Paper Wigs and 3D Scan on Monday @ 1:30 pm!!_
+* ~~_**To Do Monday:** Theatre Research - Make Paper Wigs and 3D Scan on Monday @ 1:30 pm!!_~~
 
 June 8, 2016
 ---
@@ -63,7 +63,7 @@ June 6, 2016
       * ~~_**To Do When There's Time:** Rearrange the whole dataset by date/title_~~
    * Meeting with Jordan & Subashini
       * General Plan, Clarifications
-      * _**To Do Next Time:** Fill in D4 (Data Types) column for (every row above p9-fang other than p48, p64, p80, p88)_
+      * ~~_**To Do Next Time:** Fill in D4 (Data Types) column for (every row above p9-fang other than p48, p64, p80, p88)_~~
       * ~~_**To Do Next Time:** Take note of articles that stand out_~~
    * Meeting with Subashini
       * Specific Plans
@@ -86,7 +86,7 @@ June 3, 2016
 
 * Edit HCV Lab Google Calendar for half days
 
-   * _**To Do Next Time:** Add D3 column data for past data! (Those that need to be done labelled "TBA")_
+   * ~~_**To Do Next Time:** Add D3 column data for past data! (Those that need to be done labelled "TBA")_~~
 
    * _**Jordan:** When you have time, can you look over the new articles in the "EF Omitted" tab? Also, I realized that while I was typing (when I use a quote, I usually read from my kindle and instead of copying and pasting from a laptop, I retype everything) I seem to have overwritten some cells because I wasn't looking as I was typing. I think I fixed everything, but I'll look over everything when we look over the data (just letting you know in case there were some errors). Thanks!_
 
