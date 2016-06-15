@@ -25,8 +25,8 @@ June 13, 2016
    * Go back and try to add all missing D3 & D4 columns for specific data entries
 * Theatre Costumes Project
    * 3D Scanning Hats
-* _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
-* _**To Do Next Wednesday:** Meeting to make paper wigs!_
+~~* _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_~~
+~~* _**To Do Wednesday:** Meeting to make paper wigs!_~~
 
 ---
 Week 4 (6/13-6/17)
