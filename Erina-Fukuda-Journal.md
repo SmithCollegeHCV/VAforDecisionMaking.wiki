@@ -4,6 +4,19 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (6)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 15, 2016
+---
+* Speaker
+* SURF Lunch Workshop
+* Theatre Costumes Project
+   * Making paper wigs
+* VizSec
+   * Complete _ articles' data
+
+June 14, 2016
+---
+* Field trip to WPI!!
+
 June 13, 2016
 ---
 * SURF Botanical Garden Workshop
