@@ -5,6 +5,7 @@
 * So far have completed 10 articles from 2015 and 4 from 2014
 * 1 article from 2010 and 2012
 * Started importing GRIP CBS census data into SQL server
+> Great! You may want to check in with the GRIP folks - we spent a bunch of time combining the Excel files into one document with a single row per client and anonymizing the data. This may be more useful to you than the raw data.
 * Plan to finish 3 articles by today
 * Will update the google sheet with my progress by end of the day
 
