@@ -1,5 +1,5 @@
 **6/14/16**
-WPI Field Trip
+* WPI Field Trip
 
 **6/15/16**
 * So far have completed 10 articles from 2015 and 4 from 2014
