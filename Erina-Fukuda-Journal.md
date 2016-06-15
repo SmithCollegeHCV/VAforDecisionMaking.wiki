@@ -28,6 +28,10 @@ June 13, 2016
 * _**To Do Tomorrow:** Meet at lab @ 8:30 for WPI Visit!_
 * _**To Do Next Wednesday:** Meeting to make paper wigs!_
 
+---
+Week 4 (6/13-6/17)
+---
+
 June 12, 2016
 ---
 _(Make-up for June 10 Absence)_
@@ -87,7 +91,7 @@ June 6, 2016
          * ~~_**To Do Next Time:** Read an article from 2015 by tomorrow so that we can compare data!_~~
 
 ---
-Week 3 (5/31-6/03)
+Week 3 (6/06-6/10)
 ---
 
 June 3, 2016
