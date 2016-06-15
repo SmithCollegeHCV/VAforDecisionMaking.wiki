@@ -10,6 +10,7 @@ June 15, 2016
 * SURF Lunch Workshop
 * Theatre Costumes Project
    * Making wig scalps + paper wigs
+* VizSec
 
 June 14, 2016
 ---
