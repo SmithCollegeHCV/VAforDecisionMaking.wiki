@@ -9,8 +9,10 @@ June 15, 2016
 * Speaker
 * SURF Lunch Workshop
 * Theatre Costumes Project
-   * Making wig scalps + paper wigs
+   * Research hairstyles + hats during that time period through books, catalogs, etc.; decide which hair to use as model
+   * Make wig scalps + paper wigs
 * VizSec
+   * Complete 1 articles' data
 
 June 14, 2016
 ---
