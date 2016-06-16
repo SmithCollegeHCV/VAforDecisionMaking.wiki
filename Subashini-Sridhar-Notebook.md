@@ -12,6 +12,7 @@
 
 **6/16/16**
 * Plan on reading 2.5 articles
+* Will finish updating the data sheet
 
 
 
