@@ -4,6 +4,12 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (5)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 16, 2016
+---
+* VizSec
+   * Meeting @ 11 am
+   * Complete _ articles' data
+
 June 15, 2016
 ---
 * Speaker
@@ -11,6 +17,7 @@ June 15, 2016
 * Theatre Costumes Project
    * Research hairstyles + hats during that time period through books, catalogs, etc.; decide which hair to use as model
    * Make wig scalps + paper wigs
+* _**To Do Next Time:** Make the back part of the hair to attach to wig next time!_
 * VizSec
    * Complete 1 articles' data
 
