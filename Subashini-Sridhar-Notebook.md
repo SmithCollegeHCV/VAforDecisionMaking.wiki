@@ -13,6 +13,10 @@
 **6/16/16**
 * Plan on reading 2.5 articles
 * Will finish updating the data sheet
+* Meeting with Jordan at 11:00 
+ - Discussed common terminology of visualizations used in the papers, ML techniques, and analytical goals
+
+
 
 
 
