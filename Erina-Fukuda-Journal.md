@@ -1,14 +1,15 @@
 **Current Progress:**
 ---
-**Number of Articles Done:** 38   
-**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (4)  = _Total: 60_  
+**Number of Articles Done:** 40   
+**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), 2015 (2)  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
 June 16, 2016
 ---
 * VizSec
    * Meeting @ 11 am
-   * Complete _ articles' data 1
+   * Complete 3 articles' data
+   * _**To Do Tomorrow:** Check in with Jordan about 07312771 article!_
 
 June 15, 2016
 ---
