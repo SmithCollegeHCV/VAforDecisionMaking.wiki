@@ -10,6 +10,7 @@ June 21, 2016
    * Meeting with Subashini to discuss plans
    * Goal: Create an Outline
       * Clean all previous data: Re-categorize D1, D3 and D6 (added new columns with "- Categorized" at the end in case of mistakes)
+      * Add "Anomaly Detection" to list of Analytical Goal categories and go back to replace
    * _**To Do Tomorrow:** Finish the data cleaning by tomorrow before meeting!_
 
 June 20, 2016
