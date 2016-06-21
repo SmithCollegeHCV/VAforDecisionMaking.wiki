@@ -7,9 +7,10 @@
 June 21, 2016
 ---
 * VizSec
-   * Create Outline
-      * Re-categorize and compare analytical goals based off of notes given last time
-      * 
+   * Meeting with Subashini to discuss plans
+   * Goal: Create an Outline
+      * Clean all previous data: Re-categorize D1, D3 and D6 (added new columns with "- Categorized" at the end in case of mistakes)
+   * _**To Do Tomorrow:** Finish the data cleaning by tomorrow before meeting!_
 
 June 20, 2016
 ---
