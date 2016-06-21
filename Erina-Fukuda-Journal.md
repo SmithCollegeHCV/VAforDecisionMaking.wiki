@@ -39,7 +39,7 @@ June 15, 2016
 * Theatre Costumes Project
    * Research hairstyles + hats during that time period through books, catalogs, etc.; decide which hair to use as model
    * Make wig scalps + paper wigs
-* _**To Do Next Time:** Make the back part of the hair to attach to wig next time!_
+* ~~_**To Do Next Time:** Make the back part of the hair to attach to wig next time!_~~
 * VizSec
    * Complete 1 articles' data
 
