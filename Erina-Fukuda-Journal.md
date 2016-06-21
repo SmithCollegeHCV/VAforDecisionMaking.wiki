@@ -4,6 +4,19 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 21, 2016
+---
+* 
+
+June 20, 2016
+---
+* Theatre Costumes Project
+   * Paper Wig-Making
+
+---
+Week 4 (6/20-6/24)
+---
+
 June 17, 2016 (Half Day)
 ---
 * VizSec
