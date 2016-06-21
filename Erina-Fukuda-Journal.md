@@ -6,7 +6,10 @@
 
 June 21, 2016
 ---
-* 
+* VizSec
+   * Create Outline
+      * Re-categorize and compare analytical goals based off of notes given last time
+      * 
 
 June 20, 2016
 ---
