@@ -9,7 +9,7 @@ June 21, 2016
 * VizSec
    * Meeting with Subashini to discuss plans
    * Goal: Create an Outline
-      * Clean all previous data: Add/Re-categorize D1, D3 and D6 (added new columns with "- Categorized" at the end)
+      * Clean all previous data: Add/Re-categorize D1, D3 and D6 (added new columns in sheet with "... - Categorized" at the end)
       * Add "Anomaly Detection" to list of Analytical Goal categories and re-categorize D6
    * _**To Do Tomorrow:** Meet with Subashini for Outline!_
 
