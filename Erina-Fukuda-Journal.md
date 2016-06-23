@@ -10,9 +10,10 @@ June 23, 2016
    * Rewrite takeaways for table created yesterday
    * Complete 1 articles' data
    * Meeting with Jordan
-      * Go back and re-categorize D2
-      * Go back and redo D8 (Case Study vs. User Study vs. Experiment)
-      * _**To Do Tomorrow:** Add coordinated visualization? (D12) column
+      * _**To Do Tomorrow:** Add coordinated visualization (D12) column_  
+      * _**To Do Tomorrow:** Go back and re-categorize D2_   
+      * _**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_
+
    * Meeting with Subashini
       * Compare articles
       * _**To Do Tomorrow:** Based on comparisons/changes, recreate two tables to accommodate changes_
@@ -25,7 +26,7 @@ June 22, 2016 (Half Day)
       * Create Sheet of analyzed data (Name, D1, D6, Year)
       * Sort data by year + D6
       * Sort data by D1 + D6
-* _**To Do Tomorrow:** Meeting with Jordan @ 1:30 pm_
+* ~~_**To Do Tomorrow:** Meeting with Jordan @ 1:30 pm_~~
 
 June 21, 2016
 ---
