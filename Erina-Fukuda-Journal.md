@@ -12,6 +12,7 @@ June 23, 2016
    * Meeting with Jordan
       * Go back and re-categorize D2
       * Go back and redo D8 (Case Study vs. User Study vs. Experiment)
+      * _**To Do Tomorrow:** Add coordinated visualization? (D12) column
    * Meeting with Subashini
       * Compare articles
       * _**To Do Tomorrow:** Based on comparisons/changes, recreate two tables to accommodate changes_
