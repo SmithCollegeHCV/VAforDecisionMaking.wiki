@@ -7,16 +7,15 @@
 June 23, 2016
 ---
 * VizSec
-   * Rewrite takeaways for table created yesterday
+   * Write takeaways for table created yesterday
    * Complete 1 articles' data
    * Meeting with Jordan
       * _**To Do Tomorrow:** Add coordinated visualization (D12) column_  
       * _**To Do Tomorrow:** Go back and re-categorize D2_   
       * _**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_
-
    * Meeting with Subashini
       * Compare articles
-      * Based on comparisons/changes, recalculate two tables to accommodate changes_
+      * Based on comparisons/changes, recalculate two tables to accommodate changes
 
 * Herrell's ice cream!! :yum: 
 
