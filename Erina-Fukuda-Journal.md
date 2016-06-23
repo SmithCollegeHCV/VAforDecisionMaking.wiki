@@ -1,7 +1,7 @@
 **Current Progress:**
 ---
-**Number of Articles Done:** 42   
-**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), ~~2015~~  = _Total: 60_  
+**Number of Articles Done:** 43   
+**Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (8), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
 June 23, 2016
