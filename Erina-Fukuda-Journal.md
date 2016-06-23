@@ -4,7 +4,7 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
-June 22, 2016
+June 22, 2016 (Half Day)
 ---
 * VizSec
    * Meet with Subashini, create sample data set and rough draft of outline
