@@ -4,6 +4,12 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 22, 2016
+---
+* VizSec
+   * Meet with Subashini, create sample data set and rough draft of outline
+* _**To Do Tomorrow:** Meeting with Jordan @ 1:30 pm_
+
 June 21, 2016
 ---
 * VizSec
@@ -11,7 +17,7 @@ June 21, 2016
    * Goal: Create an Outline
       * Clean all previous data: Add/Re-categorize D1, D3 and D6 (added new columns in sheet with "... - Categorized" at the end)
       * Add "Anomaly Detection" to list of Analytical Goal categories and re-categorize D6
-   * _**To Do Tomorrow:** Meet with Subashini for Outline!_
+   * ~~_**To Do Tomorrow:** Meet with Subashini for Outline!_~~
 
 June 20, 2016
 ---
