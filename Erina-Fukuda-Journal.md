@@ -15,6 +15,7 @@ June 23, 2016
    * Meeting with Subashini
       * Compare articles
       * _**To Do Tomorrow:** Based on comparisons/changes, recreate two tables to accommodate changes_
+* Herrell's ice cream trip!! :yum: 
 
 June 22, 2016 (Half Day)
 ---
