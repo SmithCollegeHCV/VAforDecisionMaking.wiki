@@ -4,6 +4,18 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (9), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 23, 2016
+---
+* VizSec
+   * Rewrite takeaways for table created yesterday
+   * Complete 1 articles' data
+   * Meeting with Jordan
+      * Go back and re-categorize D2
+      * Go back and redo D8 (Case Study vs. User Study vs. Experiment)
+   * Meeting with Subashini
+      * Compare articles
+      * _**To Do Tomorrow:** Based on comparisons/changes, recreate two tables to accommodate changes_
+
 June 22, 2016 (Half Day)
 ---
 * VizSec
