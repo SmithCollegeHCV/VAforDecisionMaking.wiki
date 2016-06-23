@@ -8,6 +8,9 @@ June 22, 2016 (Half Day)
 ---
 * VizSec
    * Meet with Subashini, create sample data set and rough draft of outline
+      * Create Sheet of analyzed data (Name, D1, D6, Year)
+      * Sort data by year + D6
+      * Sort data by D1 + D6
 * _**To Do Tomorrow:** Meeting with Jordan @ 1:30 pm_
 
 June 21, 2016
