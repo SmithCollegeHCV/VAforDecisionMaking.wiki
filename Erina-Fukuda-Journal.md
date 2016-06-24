@@ -8,6 +8,8 @@ June 24, 2016
 ---
 * VizSec
    * Go back and redo all data in D8 column
+   * Go back and re-categorize D2 column
+   * Add above to raw data table
 
 June 23, 2016
 ---
@@ -16,7 +18,7 @@ June 23, 2016
    * Complete 1 articles' data
    * Meeting with Jordan
       * _**To Do Tomorrow:** Add coordinated visualization (D12) column_
-      * _**To Do Tomorrow:** Go back and re-categorize D2_
+      * ~~_**To Do Tomorrow:** Go back and re-categorize D2_~~
       * ~~_**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_~~
       * _**To Do Tomorrow:** Download Latex! (https://www.sharelatex.com/)_
    * Meeting with Subashini
