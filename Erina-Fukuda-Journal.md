@@ -11,6 +11,7 @@ June 24, 2016
    * Go back and re-categorize D2 column
    * Add above to raw data table and re-sort
    * Register for Latex
+   * Start inputting data for D12 & D13
 
 June 23, 2016
 ---
