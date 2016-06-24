@@ -10,6 +10,7 @@ June 24, 2016
    * Go back and redo all data in D8 column
    * Go back and re-categorize D2 column
    * Add above to raw data table and re-sort
+   * Register for Latex
 
 June 23, 2016
 ---
