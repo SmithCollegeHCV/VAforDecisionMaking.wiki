@@ -18,7 +18,8 @@ June 23, 2016
    * Write takeaways for table created yesterday
    * Complete 1 articles' data
    * Meeting with Jordan
-      * _**To Do Tomorrow:** Add coordinated visualization (D12) column_
+      * _**To Do Tomorrow:** Reread articles and add coordinated visualization (D12) column_
+      * _**To DO Tomorrow:** Reread articles and add Visualization Traits - Overview & Zoom (D13) column_
       * ~~_**To Do Tomorrow:** Go back and re-categorize D2_~~
       * ~~_**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_~~
       * ~~_**To Do Tomorrow:** Register for Latex! (https://www.sharelatex.com/)_~~
