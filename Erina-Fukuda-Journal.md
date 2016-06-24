@@ -9,7 +9,7 @@ June 24, 2016
 * VizSec
    * Go back and redo all data in D8 column
    * Go back and re-categorize D2 column
-   * Add above to raw data table
+   * Add above to raw data table and re-sort
 
 June 23, 2016
 ---
