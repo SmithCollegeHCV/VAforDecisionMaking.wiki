@@ -21,7 +21,7 @@ June 23, 2016
       * _**To Do Tomorrow:** Add coordinated visualization (D12) column_
       * ~~_**To Do Tomorrow:** Go back and re-categorize D2_~~
       * ~~_**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_~~
-      * _**To Do Tomorrow:** Download Latex! (https://www.sharelatex.com/)_
+      * ~~_**To Do Tomorrow:** Register for Latex! (https://www.sharelatex.com/)_~~
    * Meeting with Subashini
       * Compare articles
       * Based on comparisons/changes, recalculate two tables to accommodate changes
