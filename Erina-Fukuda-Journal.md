@@ -7,7 +7,7 @@
 June 24, 2016
 ---
 * VizSec
-   * Go back and redo D8
+   * Go back and redo all data in D8 column
 
 June 23, 2016
 ---
