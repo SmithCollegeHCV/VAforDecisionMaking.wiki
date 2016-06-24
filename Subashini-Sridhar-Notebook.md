@@ -34,7 +34,14 @@
   - TO DO TOMORROW: table to count how many of different types of visualizations occur with each type of analytical goal
 
 **6/23/16** 
-* 
+* Meeting with Jordan
+  - Categorize D2 to indicate if visualizations are coordinated
+  - Recheck if D8 validation methods is properly labelled as Case Study, User Study, or Experiment
+  - Register for LaTex
+* Meeting with Erina
+  - Compared articles from 2015 based upon D2 and D6 Analytical Goal Type
+* To Do Tomorrow: Continue with Data cleanup and outline
+
  
 
 
