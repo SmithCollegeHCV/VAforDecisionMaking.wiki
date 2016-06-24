@@ -16,6 +16,26 @@
 * Meeting with Jordan at 11:00 
  - Discussed common terminology of visualizations used in the papers, ML techniques, and analytical goals
 
+**6/17/16**
+* Finished the last article in 2014
+* Read 2 more from 2013
+* To Do this weekend: Finish reading articles from 2013
+
+**6/21/16**
+* To Do: Finish reading 3 articles from 2013
+* Data Cleanup 
+  - Categorize D1 according to general visualization techniques definitions
+  - Categorize D6 according to analytical goal type
+
+**6/22/16**
+* Met with Erina to talk about outline
+* Writing outline based upon trends seen in data from 2013-15
+  - Created table of how many papers of each type of analytical goals 
+  - TO DO TOMORROW: table to count how many of different types of visualizations occur with each type of analytical goal
+
+**6/23/16** 
+* 
+ 
 
 
 
