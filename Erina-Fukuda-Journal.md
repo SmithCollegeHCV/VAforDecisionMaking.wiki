@@ -4,17 +4,21 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (8), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 24, 2016
+---
+* VizSec
+   * Go back and redo D8
+
 June 23, 2016
 ---
 * VizSec
    * Write takeaways for table created yesterday
    * Complete 1 articles' data
    * Meeting with Jordan
-      * _**To Do Tomorrow:** Add coordinated visualization (D12) column_  
-      * _**To Do Tomorrow:** Go back and re-categorize D2_   
-      * _**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_
+      * _**To Do Tomorrow:** Add coordinated visualization (D12) column_
+      * _**To Do Tomorrow:** Go back and re-categorize D2_
+      * ~~_**To Do Tomorrow:** Go back and redo D8 (Case Study vs. User Study vs. Experiment)_~~
       * _**To Do Tomorrow:** Download Latex! (https://www.sharelatex.com/)_
-
    * Meeting with Subashini
       * Compare articles
       * Based on comparisons/changes, recalculate two tables to accommodate changes
