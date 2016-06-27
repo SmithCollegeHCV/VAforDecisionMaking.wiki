@@ -8,6 +8,7 @@ June 27, 2016
 ---
 * VizSec
    * Continue D12 & D13 data
+* Streaming Data Test/Survey
 
 ---
 Week 4 (6/27-7/01)
