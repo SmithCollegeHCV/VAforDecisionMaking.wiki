@@ -7,7 +7,7 @@
 June 27, 2016
 ---
 * VizSec
-   * Finish inputting D12 & D13 data
+   * Finish inputting D12 & D13 data (Please don't use data yet - I need to go back and redo some data points)
    * Complete _ articles' data
    * Input above data into table
 * Streaming Data Test/Survey
