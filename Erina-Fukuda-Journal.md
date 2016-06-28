@@ -4,10 +4,16 @@
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (8), ~~2015~~  = _Total: 60_  
 **Years (non-Sample):** 2004 (17), 2005 (15), 2006 (18), 2007 (14), 2008 (16), 2009 (7)  = _Total: 87_  
 
+June 28, 2016 (Last Day in Lab)
+---
+* VizSec
+   * Redo missing D12 data points
+   
+
 June 27, 2016
 ---
 * VizSec
-   * Finish inputting D12 & D13 data (Please don't use data yet - I need to go back and redo some data points)
+   * Finish inputting D12 & D13 data (Please don't use data yet - I need to go back and redo missing D12 data points)
    * Complete _ articles' data
    * Input above data into table
 * Streaming Data Test/Survey
