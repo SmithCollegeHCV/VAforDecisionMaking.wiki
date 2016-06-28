@@ -13,7 +13,7 @@ June 28, 2016 (Last Day in Lab)
 June 27, 2016
 ---
 * VizSec
-   * Finish inputting D12 & D13 data (Please don't use data yet - I need to go back and redo missing D12 data points)
+   * Finish inputting D12 & D13 data (Please don't use data yet - I need to go back and redo missing D12 data points (replacing with "No" and [empty cell] to indicate no D12 or unsure, respectively))
    * Complete _ articles' data
    * Input above data into table
 * Streaming Data Test/Survey
