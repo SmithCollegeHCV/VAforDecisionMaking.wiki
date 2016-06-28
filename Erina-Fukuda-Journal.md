@@ -8,13 +8,12 @@ June 28, 2016 (Half Day/Last Day in Lab)
 ---
 * VizSec
    * Redo missing D12 data points
-   
+      * _**Jordan -** For D12, I wasn't sure if you wanted a graph that had zoom to count for "OZ." For example, if there is only one graph in the user interface but you can zoom in to see specific details, would it be considered in the "OZ" category? I included those as "OZ?" for now, along with the other graphs I wasn't sure were "OZ" or not but I can go back if needed._
 
 June 27, 2016
 ---
 * VizSec
-   * Finish inputting D12 & D13 data (Please don't use data yet - I need to go back and redo missing D12 data points (replacing with "No" indicate no D12))
-      * _**Jordan -** For D12, I wasn't sure if you wanted a graph that had zoom to count for "OZ." For example, if there is only one graph in the user interface but you can zoom in to see specific details, would it be considered in the "OZ" category? I included those as "OZ?" for now, along with the other graphs I wasn't sure were "OZ" or not but I can go back if needed._
+   * Finish inputting D12 & D13 data (~~Please don't use data yet - I need to go back and redo missing D12 data points (replacing with "No" indicate no D12)~~)
    * Complete _ articles' data
    * Input above data into table
 * Streaming Data Test/Survey
