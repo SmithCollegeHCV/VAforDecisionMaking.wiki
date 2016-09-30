@@ -1,4 +1,4 @@
-**Current Progress:**
+**Progress at the End of Summer Research:**
 ---
 **Number of Articles Done:** 43   
 **Years (Sample):** ~~2010,~~ ~~2011,~~ ~~2012,~~ 2013 (9), 2014 (8), ~~2015~~  = _Total: 60_  
